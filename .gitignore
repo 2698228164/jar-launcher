@@ -1,0 +1,9 @@
+# 工具运行数据（含上传的 jar、服务配置与日志，不要提交）
+jar-launcher-data/
+
+# 编译产物
+*.class
+
+# 系统文件
+.DS_Store
+Thumbs.db
