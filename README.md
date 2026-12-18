@@ -11,6 +11,10 @@
 
 ## 启动
 
+双击启动脚本即可：Windows 用 `start.bat`，macOS 用 `start.command`（首次运行如被系统拦截，右键选择「打开」），Linux 用 `start.sh`。脚本自动从 `JAVA_HOME` 或 `PATH` 查找 Java。
+
+也可以命令行启动：
+
 ```bash
 java JarLauncher.java
 ```
